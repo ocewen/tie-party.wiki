@@ -124,7 +124,7 @@ Al registrarnos con éxito nos llegará al correo un mensaje para verificar nues
 
 Al hacer click en el correo de verificación volveremos a la pantalla principal con el siguiente mensaje.
 
-![Imagen de Registro](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/verify.png)
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/verify.png)
 
 **Inicio de Sesión**
 Una vez registrador y hayamos verificado el correo podemos iniciar sesión en la aplicación. Para ello introducimos nuestro correo y la contraseña en el login de la parte superior de la página. 
@@ -133,6 +133,8 @@ Podemos cerrar sesión de la misma manera una vez que la hayamos iniciado dándo
 
 **Pantalla de Usuario**
 Justo después de iniciar sesión la aplicación nos redirigirá a nuestra gestión de fiestas por lo que nos mostrará una pantalla como esta.
+
+![Imagen de perfil](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/panel.png)
 
 En nuestra pantalla de gestión disponemos de un sidebar con las opciones:
 * Amigos (usuarios en nuestra lista de amigos)
@@ -154,6 +156,7 @@ También disponemos de un Nav con las opciones:
 Si hacemos click en ver perfil nos llevará a una pestaña en la que podemos editar nuestro nombre y apellidos, nuestras contraseñas o seleccionar una foto de perfil.
 
 
+![Imagen de perfil](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/prefil.PNG)
 
 Podemos volver hacia atrás haciendo click en el Nav en la opción Todas las Fiestas.
 
@@ -165,24 +168,36 @@ Aquí podremos eliminarlos de nuestra lista de  amigos o mantenerlos para luego 
 
 La opción de solicitudes de amistad nos avisará si tenemos una nueva solicitud de amistad mediante un círculo con el color de la empresa. En el interior llevará un número representativo de el número de solicitudes pendientes que tenemos.
 
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/amigos.PNG)
+
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/solivitud.PNG)
+
 **Creación y gestión de una Fiesta**
 Si hacemos click en el botón se nos abrirá una ventana modal en la que aparecerá un formulario para insertar los primeros datos de nuestra fiesta.
 
 
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/fiesta.png)
 
 Insertamos un nombre para nuestra fiesta y seleccionamos un tipo de ocasión.
+
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/nuevafiesta.PNG)
 
 Una vez dado click en crear fiesta nos devolverá a la vista genérica de usuario, pero esta vez con una novedad, ¡la fiesta está ahí!
 
 Al ser creada por nosotros aparecerá una corona para indicar que es propia. También se dispondrá de un botón de editar o borrar la fiesta (Si no se dispone de Tie-Party Premium Access el usuario sólo podrá tener activas dos fiestas simultáneamente).
+
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/fiesta1.PNG)
 
 Vamos a hacer click en nuestra fiesta o en el botón de editar para editar nuestra fiesta, ¡Las fiestas sin descripción y con la foto predeterminada de Tie-Party no llaman la atención!
 
 Al entrar en la gestión de nuestra fiesta dispondremos de los siguientes accesos:
 
 
-
-
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/gestionfiesta.PNG)
 
 Un Nav en el que gestionar los servicios ofrecidos por las empresas, un sidebar en el que podemos obtener todos los datos de la fiesta, programarla y volver a nuestro perfil global.
 
@@ -192,6 +207,9 @@ Si abrimos servicios nos saldrán todos los servicios que hemos contratado.
 
 La lista de Herramientas son unas herramientas ofrecidas gratuitamente por gentileza de Tie-Party.
 
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/servicio.PNG)
+
 Si damos a todos los servicios en el Nav saldrá una lista de todos los servicios ofrecidos con su descripción como por ejemplo un DJ para nuestras bodas el cual podremos añadirlo a nuestra fiesta dándole al botón de +.
 
 
@@ -199,6 +217,9 @@ Si hacemos click en la opción de programar nos permitirá subir una foto para n
 
 **Empresa**
 Para poder registrarse como empresa tenemos que dirigirnos a la página principal de Tie-Party y una vez allí bajar hasta el footer y tendremos nuestro formulario de registro y nuestro acceso para empresa.
+
+
+![Imagen de verificación](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/empresa.PNG)
 
 Al hacer login como empresa nos redirigirá a una pantalla parecida a la de los usuarios estándar, pero con diferentes acciones.
 Cuando éramos usuarios premium nuestro marco de foto nos lo indicaba con una corona, en este caso, al ser empresa nuestro identificativo son unos engranajes con el color de la empresa.
