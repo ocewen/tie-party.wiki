@@ -120,9 +120,11 @@ Si alguno de los campos introducidos no es correcto nos saldrá un error en la v
 
 Al registrarnos con éxito nos llegará al correo un mensaje para verificar nuestra cuenta y poder ingresar en Tie-Party. También nos redirigirá a la página principal con un mensaje de estado.
 
-
+![Imagen de Registro](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/registro1.png)
 
 Al hacer click en el correo de verificación volveremos a la pantalla principal con el siguiente mensaje.
+
+![Imagen de Registro](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/verify.png)
 
 **Inicio de Sesión**
 Una vez registrador y hayamos verificado el correo podemos iniciar sesión en la aplicación. Para ello introducimos nuestro correo y la contraseña en el login de la parte superior de la página. 
