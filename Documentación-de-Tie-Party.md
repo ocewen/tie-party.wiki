@@ -9,9 +9,9 @@ Para evitar posibles problemas con el uso de las diferentes imágenes del proyec
 3. [Diseño de la base de datos](#dise%C3%B1o-de-la-base-de-datos)
 4. [Diseño de las interfaces](#dise%C3%B1o-de-las-interfaces)
 5. [Páginas de Tie-party](#p%C3%A1ginas-de-tie-party)
-6. [Manual de usuario](#manual)
-7. [Tie-party Premium](#premium)
-8. [Bibliografía](#biblio)
+6. [Manual de usuario](#manual-de-usuario)
+7. [Tie-party Premium](#tie-party-premium)
+8. [Bibliografía](#bibliografía)
 
 ***
 
