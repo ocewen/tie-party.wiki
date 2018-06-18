@@ -156,7 +156,7 @@ También disponemos de un Nav con las opciones:
 Si hacemos click en ver perfil nos llevará a una pestaña en la que podemos editar nuestro nombre y apellidos, nuestras contraseñas o seleccionar una foto de perfil.
 
 
-![Imagen de perfil](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/prefil.PNG)
+![Imagen de perfil](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/perfil.PNG)
 
 Podemos volver hacia atrás haciendo click en el Nav en la opción Todas las Fiestas.
 
