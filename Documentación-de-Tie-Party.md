@@ -109,6 +109,8 @@ El formulario nos pedirá los siguientes datos:
 * Email
 * Contraseña
 * Confirmación de contraseña
+
+
 ![Imagen de Registro](https://raw.githubusercontent.com/ocewen/tie-party/master/public/images/documentacion/registro.png)
 
 El correo no tiene por qué ser real, debido a que el gestor de correo en uso actual es MailTrap.
