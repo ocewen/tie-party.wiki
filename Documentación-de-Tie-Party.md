@@ -207,7 +207,7 @@ En peticiones los usuarios mandan a las empresas pedidos para que las empresas g
 
 En servicios pendientes las empresas pueden cancelar los servicios de las fiestas.
 
-**Tie-Party Premium**
+### Tie-Party Premium
 Si no dispones de Tie-Party Premium sólo podrás tener dos fiestas activas al mismo tiempo.
 
 En tu perfil de usuario dispones de un enlace para hacerte usuario premium. Este enlace te llevará a la plataforma de pago PayPal que, tras efectuar el pago te redirigirá a la aplicación de nuevo con tu estado de premium y tu corona en tu perfil.
