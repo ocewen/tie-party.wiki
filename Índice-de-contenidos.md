@@ -1,8 +1,0 @@
-1. [Objetivo del Proyecto](#objetivo-del-proyecto)
-2. [Necesidades y requisitos](#necesidades-y-requisitos)
-3. [Diseño de la base de datos](#dise%C3%B1o-de-la-base-de-datos)
-4. [Diseño de las interfaces](#dise%C3%B1o-de-las-interfaces)
-5. [Páginas de Tie-party](#p%C3%A1ginas-de-tie-party)
-6. [Manual de usuario](#manual)
-7. [Tie-party Premium](#premium)
-8. [Bibliografía](#biblio)
