@@ -29,8 +29,7 @@ En primer lugar llegamos a la conclusión de innovar y actualizarnos en el merca
 Una vez logrado el despliegue procedemos al desarrollo de una **Base de Datos**, explicada y detallada en el siguiente apartado, que permita una interacción simple y rápida. La base de datos está montada en **MySql** con acceso mediante una interfaz gráfica **PhpMyAdmin** .
 
 A continuación comienza el desarrollo en sí de lo que sería la aplicación. Decididos a innovar comenzamos a formarnos en el framework Laravel, conocido como el Framework de los artesanos. Gracias a este Framework podemos desarrollar un código limpio y preciso.
-Los requisitos para usarlo fueron tener una versión de _PHP 7.1.3_ o superior, habilitar las extensiones PDO, OpenSSL, Mbstring, Tokenizer, XML y la extensión para JSON y usar la última versión de Composer.
-_**Laravel **_nos da la opción de Eloquent, un gran ORM(Object-Relational mapping) que nos permite hacer implementaciones en nuestra Base de Datos de manera simple.
+Los requisitos para usarlo fueron tener una versión de _PHP 7.1.3_ o superior, habilitar las extensiones PDO, OpenSSL, Mbstring, Tokenizer, XML y la extensión para JSON y usar la última versión de Composer. **_Laravel_** nos da la opción de Eloquent, un gran ORM(Object-Relational mapping) que nos permite hacer implementaciones en nuestra Base de Datos de manera simple.
 Para el desarrollo de las hojas de estilo, como explicaremos más adelante, hemos utilizado un framework llamado **PostCSS**. Para ejecutar este framework tuvimos que instalar **_Node.js_** y **_Gulp_**, junto a los plugins que expondremos en el apartado de interfaces. Tanto Node.js como Gulp fueron necesarios durante el desarrollo del proyecto, pero no se requieren para su puesta en marcha.
 
 ***
