@@ -24,7 +24,7 @@ La idea de este proyecto es acercar la enorme variedad de posibilidades que exis
 
 ### Necesidades y requisitos
 En Tie-Party nos encontramos ante la necesidad de agilizar cualquier tipo de interacción del usuario con la aplicación. Por ello, seguimos una estructura clara y concisa para lograr que el usuario se sienta atraído.
-En primer lugar llegamos a la conclusión de innovar y actualizarnos en el mercado actual mediante los diferentes **Frameworks **más usados en el día a día. ¿Cuál es nuestro primer problema? Para llevar a cabo este reto era necesaria la interacción mutua entre ambos desarrolladores, por lo que, tuvimos que crear un servidor FTP para conseguir que los dos pudiéramos acceder al desarrollo de la aplicación y, por otro lado, un servidor WEB para poder observar los cambios en la web sin tener que estar de manera local en el servidor.
+En primer lugar llegamos a la conclusión de innovar y actualizarnos en el mercado actual mediante los diferentes **Frameworks** más usados en el día a día. ¿Cuál es nuestro primer problema? Para llevar a cabo este reto era necesaria la interacción mutua entre ambos desarrolladores, por lo que, tuvimos que crear un servidor FTP para conseguir que los dos pudiéramos acceder al desarrollo de la aplicación y, por otro lado, un servidor WEB para poder observar los cambios en la web sin tener que estar de manera local en el servidor.
 
 Una vez logrado el despliegue procedemos al desarrollo de una **Base de Datos**, explicada y detallada en el siguiente apartado, que permita una interacción simple y rápida. La base de datos está montada en **MySql **con acceso mediante una interfaz gráfica **PhpMyAdmin**.
 
